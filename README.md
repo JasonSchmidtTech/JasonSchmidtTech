@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hey all, I'm JasonSchmidtTech 🙌
 
-<!--
-**JasonSchmidtTech/JasonSchmidtTech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer · C#
 
-Here are some ideas to get you started:
+**Things I build with:** C#, TypeScript & Node.js, PHP, Scala, TypeScript, React & Node.js, C & Linux, Swift & iOS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Off the clock
+
+- ⚡ My editor config is older than some of my repos.
+
+### Currently
+
+- 🧪 Exploring side projects
+- 🔨 Building a home lab setup
+
+### A few things about me
+
+- ⚡ Never far from philosophy
+- 💬 Ask me about distributed systems
+
+### Interests
+
+- performance
+- distributed systems
+- automation
